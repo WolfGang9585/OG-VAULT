@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<title>OG Vault — App</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<style>
+  body{background:#000;color:#eaeaea;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;display:flex;min-height:100vh;align-items:center;justify-content:center}
+  .card{max-width:720px;padding:28px;margin:16px;border:1px solid #222;border-radius:14px;background:linear-gradient(180deg,#0b0b0b,#050505)}
+  h1{margin:0 0 10px} p{line-height:1.5}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+  a.btn{display:inline-block;padding:10px 14px;border:1px solid #333;border-radius:10px;text-decoration:none;color:#eaeaea}
+  code{background:#111;padding:2px 6px;border-radius:6px}
+</style>
+</head><body>
+<div class="card">
+  <h1>OG Vault</h1>
+  <p>Welcome! Your OG Vault web app is running.</p>
+  <ul>
+    <li>Health check: <a class="btn" href="/health" target="_blank">/health</a></li>
+    <li>Home URL: <code>/</code> (auto-redirects to this page)</li>
+  </ul>
+  <h3>Install on your phone</h3>
+  <p><b>iPhone (Safari):</b> Share → <i>Add to Home Screen</i><br>
+     <b>Android (Chrome):</b> ⋮ menu → <i>Add to Home screen</i></p>
+  <div class="row">
+    <a class="btn" href="https://support.apple.com/en-us/HT208982" target="_blank">iPhone how‑to</a>
+    <a class="btn" href="https://support.google.com/chrome/answer/9658361" target="_blank">Android how‑to</a>
+  </div>
+</div>
+<script>
+if ('serviceWorker' in navigator) { navigator.serviceWorker.register('/service-worker.js').catch(()=>{}); }
+</script>
+</body></html>
